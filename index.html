@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>         Whack-a-Mole   </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="top">
+      <h1>Whack-a-Mole</h1>
+      <div class="scoreboard" role="status" aria-live="polite">
+        Score: <span id="score">0</span>
+      </div>
+    </header>
+
+    <section class="game-area">
+      <!-- Game board with 3 round mole buttons side-by-side -->
+      <div class="game-board" aria-label="Whack a mole board">
+        <button class="mole-btn" aria-label="hole 1"></button>
+        <button class="mole-btn" aria-label="hole 2"></button>
+        <button class="mole-btn" aria-label="hole 3"></button>
+      </div>
+
+      <!-- Restart button (non-functional for now) -->
+      <button id="restart" class="restart">Restart</button>
+    </section>
+
+    <footer class="footer-note">
+      <p>Note: a pre-defined <code>.active</code> CSS class is included for future JS (it gives a green active state).</p>
+    </footer>
+  </main>
+</body>
+</html>
+
+
